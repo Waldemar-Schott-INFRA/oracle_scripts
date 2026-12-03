@@ -11,7 +11,7 @@ HTML_FILE="$SCRIPTPATH/notused_$SID.html"
 DATUM=$(date +"%Y%m%d__%H_%M_%S")
 TAGE=365
 VERTEILER="Waldemar.schott@burda.com"
-#VERTEILER="Waldemar.schott@burda.com philippe.brechenmacher@burda.com frank.ockenfuss@burda.cpom Dennis.Gampe@burda.com Klaus.Gindner@burda.com"
+#VERTEILER="Waldemar.schott@burda.com philippe.brechenmacher@burda.com frank.ockenfuss@burda.com Dennis.Gampe@burda.com Klaus.Gindner@burda.com  manfred.delakowitz@burda.com"
 MAIL=/usr/bin/s-nail
 
 echo "SET echo off
